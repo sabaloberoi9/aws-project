@@ -2,7 +2,7 @@
 
 **An event-driven, multimodal AI grading architecture designed to eliminate academic bottlenecks and reduce operational expenditures via human-in-the-loop automation.**
 
-> **🚨 Proprietary & Confidential (Intellectual Property Notice)**  
+> ** Proprietary & Confidential (Intellectual Property Notice)**  
 > The architecture, design patterns, and codebase described in this repository are proprietary. This repository is made public strictly for portfolio demonstration and academic peer review. **No license is granted for commercial use, production deployment, or redistribution without explicit written consent from the repository owner.** 
 > *For licensing inquiries or pilot testing, please contact the author.*
 
